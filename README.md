@@ -406,3 +406,5 @@ Built for automated support ticket classification using local LLMs.
 - [FastAPI](https://fastapi.tiangolo.com/) - Modern Python web framework
 - [Ollama](https://ollama.ai/) - Local LLM runtime
 - [extract-msg](https://github.com/mattgwwalker/msg-extractor) - Outlook message parser
+
+[More Python and AI projects by Rahul Kumar](https://github.com/RahulKumar-06-08-1999#trace-an-api-request)
